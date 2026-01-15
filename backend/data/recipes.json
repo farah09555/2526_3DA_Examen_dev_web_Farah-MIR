@@ -104,17 +104,6 @@
     "image": "https://plus.unsplash.com/premium_photo-1695028378225-97fbe39df62a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   },
   {
-    "id": 1768464910810,
-    "name": "Crêpes",
-    "ingredients": [
-      "250g farine",
-      "3 œufs",
-      "500ml lait"
-    ],
-    "instructions": "Mélanger tous les ingrédients...",
-    "prepTime": 30
-  },
-  {
     "id": 1768465124248,
     "name": "Crêpes",
     "ingredients": [
